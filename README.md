@@ -1,6 +1,6 @@
 # Mol-Debate: Multi-Agent Debate Improves Structural Reasoning in Molecular Design
 
-[Wengyu Zhang](https://wengyuzhang.com), [Xiao-Yong Wei](https://www4.comp.polyu.edu.hk/~x1wei/) and [Qing Li](https://www4.comp.polyu.edu.hk/~csqli/)
+[Wengyu Zhang](https://wengyuzhang.com), [Qi Tian](https://orcid.org/0000-0002-2692-6616), [Xiao-Yong Wei](https://www4.comp.polyu.edu.hk/~x1wei/) and [Qing Li](https://www4.comp.polyu.edu.hk/~csqli/)
 
 [![](https://badgen.net/static/arXiv/2604.20254/red)](https://arxiv.org/abs/2604.20254) [![](https://badgen.net/badge/icon/Mol-Debate?icon=github&label)](https://github.com/wyuzh/Mol-Debate) 
 
